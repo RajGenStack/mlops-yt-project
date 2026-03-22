@@ -4,7 +4,7 @@ setup(
     name = 'youtube',
     version= '0.0.0',
     author= 'Bappy',
-    author_email= 'entbappy73@gmail.com',
+    author_email= 'rajansofficiall@gmail.com',
     packages= find_packages(),
     install_requires = []
 
