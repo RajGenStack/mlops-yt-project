@@ -11,6 +11,19 @@ Classifies YouTube comments as positive, neutral or negative and turns them into
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
+<p>
+  <img alt="Last commit" src="https://img.shields.io/github/last-commit/RajGenStack/End-to-End-Sentiment-Analysis-MLOps?style=flat-square&labelColor=0d1117&color=ff6b35">
+  <img alt="Top language" src="https://img.shields.io/github/languages/top/RajGenStack/End-to-End-Sentiment-Analysis-MLOps?style=flat-square&labelColor=0d1117&color=8b949e">
+  <img alt="Repository size" src="https://img.shields.io/github/repo-size/RajGenStack/End-to-End-Sentiment-Analysis-MLOps?style=flat-square&labelColor=0d1117&color=8b949e">
+</p>
+
+## What this demonstrates
+
+- A reproducible training pipeline: DVC stages with declared dependencies, parameters and outputs, so results can be rebuilt
+- Experiment tracking and a model registry in MLflow, with artifacts in S3, rather than models saved by hand
+- Serving the chosen model behind an HTTP API, packaged in a container
+- Delivery to AWS: an image built and pushed to ECR, then redeployed on EC2 from GitHub Actions
+
 ## Architecture
 
 ```mermaid
